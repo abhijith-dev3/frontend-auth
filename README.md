@@ -1,16 +1,53 @@
-# React + Vite
+# 🔐 Backend Auth System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A full-stack authentication backend built using **Node.js, Express, and MongoDB**, integrated with a React frontend and deployed on cloud platforms.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🌐 Live Links
 
-## React Compiler
+- 🟢 Frontend:https://frontend-auth-iota.vercel.app/
+- ⚙️ Backend API: https://backend-auth-b4tp.onrender.com  
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 📌 Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- User registration
+- User login
+- Password authentication
+- JWT-based authentication
+- MongoDB database integration
+- REST API architecture
+
+---
+
+## 🛠 Tech Stack
+
+- Node.js
+- Express.js
+- MongoDB Atlas
+- Mongoose
+- JWT (JSON Web Token)
+- CORS
+- Bcrypt
+
+---
+
+## 📁 API Endpoints
+
+### Auth Routes
+
+- `POST /api/auth/register` → Register new user  
+- `POST /api/auth/login` → Login user  
+
+---
+
+## 🧪 How to Test
+
+1. Open frontend link  
+2. Register a new user  
+3. Login with credentials  
+4. Data is stored in MongoDB Atlas  
+
+---
