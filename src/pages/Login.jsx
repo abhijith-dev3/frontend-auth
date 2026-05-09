@@ -1,6 +1,8 @@
 import { useState } from "react";
 import axios from "axios";
 import {useNavigate,Link} from "react-router-dom";
+const API = "https://backend-auth-b4tp.onrender.com"
+
 
 export default function Login (){
     const [email,setEmail] = useState("");
@@ -16,7 +18,7 @@ export default function Login (){
             setMessage("");
 
             const res = await axios.post (
-                "http://localhost:5000/api/auth/login",
+                `${API}/api/auth/login`,
                 {email,
                     password
                 }
